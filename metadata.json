@@ -1,0 +1,6 @@
+{
+  "name": "The German Mechanic (Pty) Ltd",
+  "description": "Mobile vehicle diagnostics, call-out service, and on-site auto repairs in Kwa-Guqa, eMalahleni, South Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
